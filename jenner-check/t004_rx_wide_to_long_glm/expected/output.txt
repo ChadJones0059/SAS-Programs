@@ -1,0 +1,424 @@
+                                                   The Jenner System               06:22 Monday, December 28, 2026     1
+
+                                 Obs    Subject    Treatment    Time1    Time2    Time3
+
+                                   1      C01       Control       49       51       49
+                                   2      C02       Control       52       54       50
+                                   3      C03       Control       47       48       48
+                                   4      C04       Control       52       55       52
+                                   5      C05       Control       46       50       56
+                                   6      L01       Low           49       47       47
+                                   7      L02       Low           43       43       47
+                                   8      L03       Low           44       42       47
+                                   9      L04       Low           45       45       45
+                                  10      L05       Low           45       46       48
+                                  11      M01       Medium        37       42       44
+                                  12      M02       Medium        44       40       40
+                                  13      M03       Medium        39       44       42
+                                  14      M04       Medium        37       45       42
+                                  15      M05       Medium        36       41       42
+                                  16      H01       High          38       34       38
+                                  17      H02       High          36       35       38
+                                  18      H03       High          37       33       35
+                                  19      H04       High          34       35       32
+                                  20      H05       High          31       31       39
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     2
+
+Subject   Treatment     Time1     Time2     Time3
+-------------------------------------------------
+C01       Control          49        51        49
+C02       Control          52        54        50
+C03       Control          47        48        48
+C04       Control          52        55        52
+C05       Control          46        50        56
+L01       Low              49        47        47
+L02       Low              43        43        47
+L03       Low              44        42        47
+L04       Low              45        45        45
+L05       Low              45        46        48
+M01       Medium           37        42        44
+M02       Medium           44        40        40
+M03       Medium           39        44        42
+M04       Medium           37        45        42
+M05       Medium           36        41        42
+H01       High             38        34        38
+H02       High             36        35        38
+H03       High             37        33        35
+H04       High             34        35        32
+H05       High             31        31        39
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     3
+
+Subject   Treatment      Time  Position
+---------------------------------------
+C01       Control          49         1
+C02       Control          52         1
+C03       Control          47         1
+C04       Control          52         1
+C05       Control          46         1
+L01       Low              49         1
+L02       Low              43         1
+L03       Low              44         1
+L04       Low              45         1
+L05       Low              45         1
+M01       Medium           37         1
+M02       Medium           44         1
+M03       Medium           39         1
+M04       Medium           37         1
+M05       Medium           36         1
+H01       High             38         1
+H02       High             36         1
+H03       High             37         1
+H04       High             34         1
+H05       High             31         1
+C01       Control          51         2
+C02       Control          54         2
+C03       Control          48         2
+C04       Control          55         2
+C05       Control          50         2
+L01       Low              47         2
+L02       Low              43         2
+L03       Low              42         2
+L04       Low              45         2
+L05       Low              46         2
+M01       Medium           42         2
+M02       Medium           40         2
+M03       Medium           44         2
+M04       Medium           45         2
+M05       Medium           41         2
+H01       High             34         2
+H02       High             35         2
+H03       High             33         2
+H04       High             35         2
+H05       High             31         2
+C01       Control          49         3
+C02       Control          50         3
+C03       Control          48         3
+C04       Control          52         3
+C05       Control          56         3
+L01       Low              47         3
+L02       Low              47         3
+L03       Low              47         3
+L04       Low              45         3
+L05       Low              48         3
+M01       Medium           44         3
+M02       Medium           40         3
+M03       Medium           42         3
+M04       Medium           42         3
+M05       Medium           42         3
+H01       High             38         3
+H02       High             38         3
+H03       High             35         3
+H04       High             32         3
+H05       High             39         3
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     4
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                      Class        Levels  Values                 
+                                      ---------  --------  -----------------------
+                                      Treatment         4  Control High Low Medium
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     5
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Time1                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  599.3500000  199.7833333     25.86    <.0001
+                        Error                  16  123.6000000    7.7250000                    
+                        Corrected Total        19  722.9500000                                 
+
+                                       R-Square  Coeff Var  Root MSE  Time1 Mean
+                                       --------  ---------  --------  ----------
+                                       0.829034   6.609723  2.779388    42.05000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  599.3500000  199.7833333     25.86    <.0001
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  599.3500000  199.7833333     25.86    <.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     6
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                      Class        Levels  Values                 
+                                      ---------  --------  -----------------------
+                                      Treatment         4  Control High Low Medium
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     7
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Time2                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  826.1500000  275.3833333     55.92    <.0001
+                        Error                  16   78.8000000    4.9250000                    
+                        Corrected Total        19  904.9500000                                 
+
+                                       R-Square  Coeff Var  Root MSE  Time2 Mean
+                                       --------  ---------  --------  ----------
+                                       0.912923   5.155015  2.219234    43.05000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  826.1500000  275.3833333     55.92    <.0001
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  826.1500000  275.3833333     55.92    <.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     8
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                      Class        Levels  Values                 
+                                      ---------  --------  -----------------------
+                                      Treatment         4  Control High Low Medium
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     9
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Time3                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  592.9500000  197.6500000     36.77    <.0001
+                        Error                  16   86.0000000    5.3750000                    
+                        Corrected Total        19  678.9500000                                 
+
+                                       R-Square  Coeff Var  Root MSE  Time3 Mean
+                                       --------  ---------  --------  ----------
+                                       0.873334   5.263121  2.318405    44.05000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  592.9500000  197.6500000     36.77    <.0001
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  592.9500000  197.6500000     36.77    <.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    10
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                      Class        Levels  Values                 
+                                      ---------  --------  -----------------------
+                                      Treatment         4  Control High Low Medium
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    11
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Time1                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  599.3500000  199.7833333     25.86    <.0001
+                        Error                  16  123.6000000    7.7250000                    
+                        Corrected Total        19  722.9500000                                 
+
+                                       R-Square  Coeff Var  Root MSE  Time1 Mean
+                                       --------  ---------  --------  ----------
+                                       0.829034   6.609723  2.779388    42.05000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  599.3500000  199.7833333     25.86    <.0001
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  599.3500000  199.7833333     25.86    <.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    12
+
+                                                   The GLM Procedure
+                                              Least Squares Means       
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                                  LSMEAN
+                                       Treatment  Time1 LSMEAN    Number
+                                       ---------  ------------  --------
+                                       Control      49.2000000         1
+                                       High         35.2000000         2
+                                       Low          45.2000000         3
+                                       Medium       38.6000000         4
+
+                                        Least Squares Means for effect Treatment    
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                               Dependent Variable: Time1            
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     <.0001    0.1456    <.0001
+                                    2           <.0001              0.0002    0.2534
+                                    3           0.1456    0.0002              0.0084
+                                    4           <.0001    0.2534    0.0084          
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    13
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                      Class        Levels  Values                 
+                                      ---------  --------  -----------------------
+                                      Treatment         4  Control High Low Medium
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    14
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Time2                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  826.1500000  275.3833333     55.92    <.0001
+                        Error                  16   78.8000000    4.9250000                    
+                        Corrected Total        19  904.9500000                                 
+
+                                       R-Square  Coeff Var  Root MSE  Time2 Mean
+                                       --------  ---------  --------  ----------
+                                       0.912923   5.155015  2.219234    43.05000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  826.1500000  275.3833333     55.92    <.0001
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  826.1500000  275.3833333     55.92    <.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    15
+
+                                                   The GLM Procedure
+                                              Least Squares Means       
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                                  LSMEAN
+                                       Treatment  Time2 LSMEAN    Number
+                                       ---------  ------------  --------
+                                       Control      51.6000000         1
+                                       High         33.6000000         2
+                                       Low          44.6000000         3
+                                       Medium       42.4000000         4
+
+                                        Least Squares Means for effect Treatment    
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                               Dependent Variable: Time2            
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     <.0001    0.0007    <.0001
+                                    2           <.0001              <.0001    <.0001
+                                    3           0.0007    <.0001              0.4235
+                                    4           <.0001    <.0001    0.4235          
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    16
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                      Class        Levels  Values                 
+                                      ---------  --------  -----------------------
+                                      Treatment         4  Control High Low Medium
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    17
+
+                                                   The GLM Procedure
+                                               Dependent Variable: Time3                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  592.9500000  197.6500000     36.77    <.0001
+                        Error                  16   86.0000000    5.3750000                    
+                        Corrected Total        19  678.9500000                                 
+
+                                       R-Square  Coeff Var  Root MSE  Time3 Mean
+                                       --------  ---------  --------  ----------
+                                       0.873334   5.263121  2.318405    44.05000
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  592.9500000  197.6500000     36.77    <.0001
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Treatment         3  592.9500000  197.6500000     36.77    <.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    18
+
+                                                   The GLM Procedure
+                                              Least Squares Means       
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                                  LSMEAN
+                                       Treatment  Time3 LSMEAN    Number
+                                       ---------  ------------  --------
+                                       Control      51.0000000         1
+                                       High         36.4000000         2
+                                       Low          46.8000000         3
+                                       Medium       42.0000000         4
+
+                                        Least Squares Means for effect Treatment    
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)      
+                                                
+                                               Dependent Variable: Time3            
+
+                                    i/j              1         2         3         4
+                                    --------  --------  --------  --------  --------
+                                    1                     <.0001    0.0497    <.0001
+                                    2           <.0001              <.0001    0.0074
+                                    3           0.0497    <.0001              0.0223
+                                    4           <.0001    0.0074    0.0223          
+

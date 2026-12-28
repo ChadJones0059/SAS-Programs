@@ -1,0 +1,279 @@
+                                                   The Jenner System               06:22 Monday, December 28, 2026     1
+
+                                                                        Flu
+                                          Obs     Region     Temp    Incidence
+
+                                            1    NorthWes     2.1       0.08
+                                            2    NorthWes     2.9       0.22
+                                            3    NorthWes    10.7       0.02
+                                            4    NorthWes    30.7       0.00
+                                            5    NorthWes     6.0       0.28
+                                            6    NorthWes    10.8       0.10
+                                            7    NorthWes    32.7       0.00
+                                            8    NorthWes     8.6       0.03
+                                            9    NorthWes    -6.0       0.74
+                                           10    NorthWes    21.7       0.00
+                                           11    NorthWes    20.4       0.01
+                                           12    NorthWes    30.5       0.00
+                                           13    NorthWes    22.4       0.00
+                                           14    NorthWes    28.8       0.00
+                                           15    NorthWes     8.3       0.04
+                                           16    NorthWes     9.3       0.05
+                                           17    NorthWes    -2.2       0.23
+                                           18    NorthWes    14.2       0.02
+                                           19    NorthWes    23.6       0.00
+                                           20    NorthWes     6.6       0.03
+                                           21    NorthWes    37.3       0.00
+                                           22    NorthWes    26.6       0.00
+                                           23    NorthWes    34.4       0.00
+                                           24    NorthWes    16.5       0.01
+                                           25    NorthWes    19.4       0.00
+                                           26    NorthWes     4.8       0.07
+                                           27    NorthWes    20.5       0.00
+                                           28    NorthWes    20.3       0.01
+                                           29    NorthWes    33.4       0.00
+                                           30    NorthWes     9.8       0.04
+                                           31    NorthWes    36.4       0.00
+                                           32    NorthWes     3.0       0.04
+                                           33    NorthWes    24.4       0.00
+                                           34    NorthWes    28.2       0.00
+                                           35    NorthEas    -2.1       1.50
+                                           36    NorthEas    31.4       0.02
+                                           37    NorthEas    20.0       0.09
+                                           38    NorthEas     1.0       0.64
+                                           39    NorthEas    24.8       0.06
+                                           40    NorthEas     7.4       0.14
+                                           41    NorthEas     4.6       0.38
+                                           42    NorthEas    21.3       0.06
+                                           43    NorthEas    -1.2       0.93
+                                           44    NorthEas     4.9       0.28
+                                           45    NorthEas    23.1       0.04
+                                           46    NorthEas     8.0       0.17
+                                           47    NorthEas    30.4       0.02
+                                           48    NorthEas    -0.6       0.34
+                                           49    NorthEas    -0.1       0.99
+                                           50    NorthEas    12.8       0.09
+                                           51    NorthEas    26.4       0.04
+                                           52    NorthEas     0.0       0.49
+                                           53    NorthEas    31.8       0.02
+                                           54    NorthEas    11.9       0.07
+                                           55    NorthEas    12.1       0.13
+                                           56    NorthEas    31.0       0.02
+                                           57    NorthEas    25.7       0.04
+                                           58    NorthEas     6.0       0.33
+                                           59    NorthEas    20.7       0.05
+                                           60    NorthEas    21.2       0.04
+                                           61    NorthEas    24.9       0.05
+                                           62    NorthEas    33.7       0.01
+                                           63    NorthEas    24.3       0.03
+                                           64    NorthEas    -5.6       1.85
+                                           65    NorthEas    33.6       0.02
+                                           66    NorthEas    -5.2       0.41
+                                           67    NorthEas    24.0       0.04
+                                           68    NorthEas    37.2       0.02
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     2
+
+                           Plot of FluIncidence*Temp.  Legend: A = 1 obs, B = 2 obs, etc.                           
+
+  2 +                                                                                                               
+    |          A                                                                                                    
+    |                                                                                                               
+    |                                                                                                               
+    |                                                                                                               
+1.5 +                 A                                                                                             
+    |                                                                                                               
+    |                                                                                                               
+    |                                                                                                               
+    |                                                                                                               
+  1 +                      A                                                                                        
+    |                   A                                                                                           
+    |                                                                                                               
+    |         A                                                                                                     
+    |                        A                                                                                      
+0.5 +                      A                                                                                        
+    |           A                    A                                                                              
+    |                     A           A B                                                                           
+    |                 A          A           A                                                                      
+    |                           A     A    A   A   A AAA               A AA       B                                 
+  0 +                             A       A  AA  A A      A    A      A C AAA AABA  AAA  AA   BBAA AAB A   A B      
+    ++---------------------+---------------------+---------------------+---------------------+---------------------+
+     -10                    0                    10                    20                    30                    40
+                                                        Temperature
+
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     3
+
+PROC GPLOT Output
+Data: WORK.FLU
+
+Variables: Region, Temp, FluIncidence
+
+    Region        Temp  FluIncidence
+----------  ----------  ------------
+  NorthWes         2.1          0.08
+  NorthWes         2.9          0.22
+  NorthWes        10.7          0.02
+  NorthWes        30.7             0
+  NorthWes           6          0.28
+  NorthWes        10.8           0.1
+  NorthWes        32.7             0
+  NorthWes         8.6          0.03
+  NorthWes          -6          0.74
+  NorthWes        21.7             0
+  NorthWes        20.4          0.01
+  NorthWes        30.5             0
+  NorthWes        22.4             0
+  NorthWes        28.8             0
+  NorthWes         8.3          0.04
+  NorthWes         9.3          0.05
+  NorthWes        -2.2          0.23
+  NorthWes        14.2          0.02
+  NorthWes        23.6             0
+  NorthWes         6.6          0.03
+  NorthWes        37.3             0
+  NorthWes        26.6             0
+  NorthWes        34.4             0
+  NorthWes        16.5          0.01
+  NorthWes        19.4             0
+  NorthWes         4.8          0.07
+  NorthWes        20.5             0
+  NorthWes        20.3          0.01
+  NorthWes        33.4             0
+  NorthWes         9.8          0.04
+  NorthWes        36.4             0
+  NorthWes           3          0.04
+  NorthWes        24.4             0
+  NorthWes        28.2             0
+  NorthEas        -2.1           1.5
+  NorthEas        31.4          0.02
+  NorthEas          20          0.09
+  NorthEas           1          0.64
+  NorthEas        24.8          0.06
+  NorthEas         7.4          0.14
+  NorthEas         4.6          0.38
+  NorthEas        21.3          0.06
+  NorthEas        -1.2          0.93
+  NorthEas         4.9          0.28
+  NorthEas        23.1          0.04
+  NorthEas           8          0.17
+  NorthEas        30.4          0.02
+  NorthEas        -0.6          0.34
+  NorthEas        -0.1          0.99
+  NorthEas        12.8          0.09
+  NorthEas        26.4          0.04
+  NorthEas           0          0.49
+  NorthEas        31.8          0.02
+  NorthEas        11.9          0.07
+  NorthEas        12.1          0.13
+  NorthEas          31          0.02
+  NorthEas        25.7          0.04
+  NorthEas           6          0.33
+  NorthEas        20.7          0.05
+  NorthEas        21.2          0.04
+  NorthEas        24.9          0.05
+  NorthEas        33.7          0.01
+  NorthEas        24.3          0.03
+  NorthEas        -5.6          1.85
+  NorthEas        33.6          0.02
+  NorthEas        -5.2          0.41
+  NorthEas          24          0.04
+  NorthEas        37.2          0.02
+
+Temp: N=68, Min=-6, Max=37.3, Mean=16.7132, Sum=1136.4999999999998
+FluIncidence: N=68, Min=0, Max=1.85, Mean=0.1681, Sum=11.429999999999996
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: FluIncidence                                            
+
+                                         Number of Observations Read        68
+                                         Number of Observations Used        68
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   3.01291   3.01291     42.15    <.0001
+                           Error                  66   4.71735   0.07147                    
+                           Corrected Total        67   7.73025                              
+
+                               Root MSE             0.26735    R-Square            0.3898
+                               Dependent Mean       0.16809    Adj R-Sq            0.3805
+                               Coeff Var          159.05216
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    0.45103   0.05432      8.30    <.0001
+                              Temp              1   -0.01693   0.00261     -6.49    <.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: FluIncidence                                            
+
+                                         Number of Observations Read        34
+                                         Number of Observations Used        34
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   0.23892   0.23892     19.12    0.0001
+                           Error                  32   0.39987   0.01250                    
+                           Corrected Total        33   0.63879                              
+
+                               Root MSE             0.11178    R-Square            0.3740
+                               Dependent Mean       0.05941    Adj R-Sq            0.3545
+                               Coeff Var          188.15231
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    0.18398   0.03434      5.36    <.0001
+                              Temp              1   -0.00709   0.00162     -4.37    0.0001
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     6
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: FluIncidence                                            
+
+                                         Number of Observations Read        34
+                                         Number of Observations Used        34
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   3.33311   3.33311     36.09    <.0001
+                           Error                  32   2.95523   0.09235                    
+                           Corrected Total        33   6.28834                              
+
+                               Root MSE             0.30389    R-Square            0.5300
+                               Dependent Mean       0.27676    Adj R-Sq            0.5154
+                               Coeff Var          109.80193
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    0.65990   0.08236      8.01    <.0001
+                              Temp              1   -0.02415   0.00402     -6.01    <.0001
+

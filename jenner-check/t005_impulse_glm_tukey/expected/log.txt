@@ -1,0 +1,95 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *manually enter data;
+4          *name our variables ;
+5          data impulse;
+6          input ID $ Repoxodin $ Gender $ T1 T2 T3 T4;
+7          datalines;
+35         ;
+36         run;
+
+NOTE: The data set WORK.IMPULSE has 27 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37         *Part 3 Test assumptions;
+38
+39
+40
+41         proc glm data=impulse;
+42         class Repoxodin;
+43         model T1=Repoxodin;
+44         lsmeans Repoxodin / adjust=tukey;
+45         run;
+46
+47         proc glm data=impulse;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.18 seconds
+      cpu time            0.18 seconds
+      
+
+48         class Repoxodin;
+49         model T2=Repoxodin;
+50         lsmeans Repoxodin / adjust=tukey;
+51         run;
+52
+53         proc glm data=impulse;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.18 seconds
+      cpu time            0.18 seconds
+      
+
+54         class Repoxodin;
+55         model T3=Repoxodin;
+56         lsmeans Repoxodin / adjust=tukey;
+57         run;
+58
+59         proc glm data=impulse;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.22 seconds
+      cpu time            0.22 seconds
+      
+
+60         class Repoxodin;
+61         model T4=Repoxodin;
+62         lsmeans Repoxodin / adjust=tukey;
+63         run;
+64
+65         proc glm data=impulse;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.19 seconds
+      cpu time            0.19 seconds
+      
+
+66         class Gender;
+67         model T1=Gender;
+68         lsmeans Gender / adjust=tukey;
+69         run;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.19 seconds
+      cpu time            0.19 seconds
+      
+

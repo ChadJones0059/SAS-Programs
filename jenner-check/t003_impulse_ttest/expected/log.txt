@@ -1,0 +1,160 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *manually enter data;
+4          *name our variables ;
+5          data impulse;
+6          input ID $ Repoxodin $ Gender $ T1 T2 T3 T4;
+7          datalines;
+35         ;
+36         run;
+
+NOTE: The data set WORK.IMPULSE has 27 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37         *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T1 of participants on Repoxodin being equal
+38         to the mean task completion time for participants NOT on repoxodin;
+39         *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal (Repoxodin usage affects completion time);
+40         proc ttest data=impulse alpha=0.035;
+41         var T1;
+42         class Repoxodin;
+43         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.14 seconds
+      cpu time            0.14 seconds
+      
+
+44         *Results from T1 at the alpha = 0.035, there is some evidence to conclude that Repoxodin treatment can have different mean
+45         response times for T1;
+46         *Reject if p-value is less than alpha. P-value = 0.3109 > 0.035 we fail to reject the null hypothesis
+47         *We can see between the Control and Repoxodin our distributions have only become slightly left skewed;
+48
+49         *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T2 of participants on Repoxodin being equal
+50         to the mean task completion time for participants NOT on repoxodin;
+51         *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal (Repoxodin usage affects completion time);
+52         proc ttest data=impulse alpha=0.035;
+53         var T2;
+54         class Repoxodin;
+55         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.12 seconds
+      
+
+56         *Results from T2 at the alpha = 0.035, there is evidence to conclude that Repoxodin treatment can have different mean
+57         response times for T2;
+58         *Reject if p-value is less than alpha. P-value = 0.6404 > 0.035 we fail to reject the null hypothesis;
+59         *Our distributions of Control and Repoxodin have only become slightly left skewed;
+60
+61         *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T3 of participants on Repoxodin being equal
+62         to the mean task completion time for participants NOT on repoxodin;
+63         *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal (Repoxodin usage affects completion time);
+64         proc ttest data=impulse alpha=0.035;
+65         var T3;
+66         class Repoxodin;
+67         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.13 seconds
+      
+
+68         *Results from T3 at the alpha = 0.035, there is significant evidence to conclude that Repoxodin treatment can have different mean
+69         response times for T3;
+70         *Reject if p-value is less than alpha. P-value = 0.2247 > 0.035 we fail to reject the null hypothesis;
+71
+72         *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T4 of participants on Repoxodin being equal
+73         to the mean task completion time for participants NOT on repoxodin;
+74         *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal (Repoxodin usage affects completion time);
+75         proc ttest data=impulse alpha=0.035;
+76         var T4;
+77         class Repoxodin;
+78         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.13 seconds
+      
+
+79         *Results from T4 at the alpha = 0.035, there is evidence to conclude that Repoxodin treatment can have different mean
+80         response times for T4;
+81         *Reject if p-value is less than alpha. P-value = 0.0735 > 0.035 we fail to reject the null hypothesis;
+82         *At the alpha = 0.035 level of significance, there is
+83
+84         *Part 2 TTest for gender;
+85
+86
+87
+88         *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T1 male participants being equal to the
+89         mean task completion time for female participants;
+90         *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal;
+91         *alpha=0.05;
+92         proc ttest data=impulse alpha=0.05;
+93         var T1;
+94         class Gender;
+95         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.13 seconds
+      
+
+96         *Results from T1 at the alpha = 0.05, there is significant evidence to conclude that Gender treatments can have different mean
+97         response times for T1;
+98         *Reject if p-value is less than alpha. P-value = 0.0370 < 0.05 we reject the null hypothesis;
+99
+100        *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T2 male participants being equal to the
+101        mean task completion time for female participants;
+102        *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal;
+103        *alpha=0.05;
+104        proc ttest data=impulse alpha=0.05;
+105        var T2;
+106        class Gender;
+107        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.14 seconds
+      cpu time            0.15 seconds
+      
+
+108        *Results from T2 at the alpha = 0.05, there is not enough evidence to conclude that Gender treatments can have different mean
+109        response times for T2;
+110        *Reject if p-value is less than alpha. P-value = 0.8646 > 0.05 we fail to reject the null hypothesis;
+111        *We have insufficient evidence to conclude that gender causes statistically different mean response times;
+112
+113        *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T3 male participants being equal to the
+114        mean task completion time for female participants;
+115        *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal;
+116        *alpha=0.05;
+117        proc ttest data=impulse alpha=0.05;
+118        var T3;
+119        class Gender;
+120        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.16 seconds
+      cpu time            0.16 seconds
+      
+
+121        *Results from T3 at the alpha = 0.05, there is not enough evidence to conclude that Gender treatments can have different mean
+122        response times for T3;
+123        *Reject if p-value is less than alpha. P-value = 0.1100 > 0.05 we fail to reject the null hypothesis;
+124        *We have insufficient evidence to conclude that gender causes statistically different mean response times;
+125
+126        *h0: mu1 = mu2 The null hypothesis is the mean task completion time for T4 male participants being equal to the
+127        mean task completion time for female participants;
+128        *hA: mu1 != mu2 The alternative hypothesis is that the mean task completion times are NOT equal;
+129        *alpha=0.05;
+130        proc ttest data=impulse alpha=0.05;
+131        var T4;
+132        class Gender;
+133        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.13 seconds
+      
+
+134        *Results from T4 at the alpha = 0.05, there is not enough evidence to conclude that Gender treatments can have different mean
+135        response times for T4;
+136        *Reject if p-value is less than alpha. P-value = 0.5074 > 0.05 we fail to reject the null hypothesis;
+137        *We have insufficient evidence to conclude that gender causes statistically different mean response times;
+138
+139
