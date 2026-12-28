@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_rx_wide_to_long_glm",
+  "source_file": "STAT 321/Assignment4.sas",
+  "source_blob_sha": "fae086f857b4d2dd3e6576142d6b3d154e61205f",
+  "source_commit": "b80cfba0851243c1490714bedb8a5d9706984b38",
+  "notes": "Environment-only changes: autoexec obs cap; bundle t003/t005 are the t-test and GLM halves of Assignment3.sas; t004 reads inline rows instead of the local CSV."
+}

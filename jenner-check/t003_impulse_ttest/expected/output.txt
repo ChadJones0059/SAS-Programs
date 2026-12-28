@@ -1,0 +1,247 @@
+                                                   The Jenner System               06:22 Monday, December 28, 2026     1
+
+                                                  The TTEST Procedure
+                                                     Variable:  T1
+
+                 Repoxodin   Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                                10   44.8000    9.4728    2.9956   31.0000   60.0000
+                 R                                17   40.4706    7.1425    1.7323   31.0000   55.0000
+                 Diff (1-2)  Pooled                     4.3294    8.0594    3.2119                    
+                 Diff (1-2)  Satterthwaite              4.3294              3.4604                    
+
+                 Repoxodin   Method             Mean    96.5% CL Mean      Std Dev   96.5% CL Std Dev 
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                           44.8000   37.3715   52.2285    9.4728    6.3438   18.1997
+                 R                           40.4706   36.4801   44.4610    7.1425    5.2076   11.2515
+                 Diff (1-2)  Pooled           4.3294   -2.8314   11.4903    8.0594    6.2100   11.4179
+                 Diff (1-2)  Satterthwaite    4.3294   -3.6869   12.3457                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25      1.35    0.1898
+                                 Satterthwaite  Unequal      15.078      1.25    0.2299
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         9        16      1.76    0.3109
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     2
+
+                                                  The TTEST Procedure
+                                                     Variable:  T2
+
+                 Repoxodin   Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                                10   44.5000    5.7203    1.8089   36.0000   54.0000
+                 R                                17   44.8824    5.0607    1.2274   38.0000   55.0000
+                 Diff (1-2)  Pooled                    -0.3824    5.3076    2.1152                    
+                 Diff (1-2)  Satterthwaite             -0.3824              2.1860                    
+
+                 Repoxodin   Method             Mean    96.5% CL Mean      Std Dev   96.5% CL Std Dev 
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                           44.5000   40.0141   48.9859    5.7203    3.8309   10.9903
+                 R                           44.8824   42.0550   47.7097    5.0607    3.6898    7.9720
+                 Diff (1-2)  Pooled          -0.3824   -5.0982    4.3335    5.3076    4.0897    7.5194
+                 Diff (1-2)  Satterthwaite   -0.3824   -5.3871    4.6224                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25     -0.18    0.8580
+                                 Satterthwaite  Unequal       17.15     -0.17    0.8632
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         9        16      1.28    0.6404
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     3
+
+                                                  The TTEST Procedure
+                                                     Variable:  T3
+
+                 Repoxodin   Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                                10   47.8000    4.5412    1.4360   43.0000   56.0000
+                 R                                17   44.0588    3.2301    0.7834   39.0000   49.0000
+                 Diff (1-2)  Pooled                     3.7412    3.7552    1.4966                    
+                 Diff (1-2)  Satterthwaite              3.7412              1.6358                    
+
+                 Repoxodin   Method             Mean    96.5% CL Mean      Std Dev   96.5% CL Std Dev 
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                           47.8000   44.2388   51.3612    4.5412    3.0412    8.7248
+                 R                           44.0588   42.2542   45.8635    3.2301    2.3551    5.0884
+                 Diff (1-2)  Pooled           3.7412    0.4046    7.0777    3.7552    2.8935    5.3201
+                 Diff (1-2)  Satterthwaite    3.7412   -0.0650    7.5474                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25      2.50    0.0193
+                                 Satterthwaite  Unequal      14.435      2.29    0.0378
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         9        16      1.98    0.2247
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     4
+
+                                                  The TTEST Procedure
+                                                     Variable:  T4
+
+                 Repoxodin   Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                                10   49.0000    4.5461    1.4376   43.0000   59.0000
+                 R                                17   44.8824    2.7359    0.6636   40.0000   49.0000
+                 Diff (1-2)  Pooled                     4.1176    3.4972    1.3937                    
+                 Diff (1-2)  Satterthwaite              4.1176              1.5833                    
+
+                 Repoxodin   Method             Mean    96.5% CL Mean      Std Dev   96.5% CL Std Dev 
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 C                           49.0000   45.4350   52.5650    4.5461    3.0445    8.7342
+                 R                           44.8824   43.3538   46.4109    2.7359    1.9948    4.3099
+                 Diff (1-2)  Pooled           4.1176    1.0103    7.2250    3.4972    2.6947    4.9546
+                 Diff (1-2)  Satterthwaite    4.1176    0.3884    7.8468                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25      2.95    0.0067
+                                 Satterthwaite  Unequal      12.914      2.60    0.0221
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         9        16      2.76    0.0735
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     5
+
+                                                  The TTEST Procedure
+                                                     Variable:  T1
+
+                 Gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                14   46.8571    4.4697    1.1946   40.0000   55.0000
+                 M                                13   36.9231    8.2509    2.2884   31.0000   60.0000
+                 Diff (1-2)  Pooled                     9.9341    6.5624    2.5276                    
+                 Diff (1-2)  Satterthwaite              9.9341              2.5814                    
+
+                 Gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                           46.8571   44.2764   49.4379    4.4697    3.2403    7.2008
+                 M                           36.9231   31.9371   41.9090    8.2509    5.9166   13.6200
+                 Diff (1-2)  Pooled           9.9341    4.7283   15.1398    6.5624    5.1466    9.0588
+                 Diff (1-2)  Satterthwaite    9.9341    4.5147   15.3535                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25      3.93    0.0006
+                                 Satterthwaite  Unequal      18.185      3.85    0.0012
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        12        13      3.41    0.0370
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     6
+
+                                                  The TTEST Procedure
+                                                     Variable:  T2
+
+                 Gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                14   45.7857    5.0715    1.3554   38.0000   55.0000
+                 M                                13   43.6154    5.3157    1.4743   36.0000   54.0000
+                 Diff (1-2)  Pooled                     2.1703    5.1901    1.9991                    
+                 Diff (1-2)  Satterthwaite              2.1703              2.0027                    
+
+                 Gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                           45.7857   42.8575   48.7139    5.0715    3.6766    8.1703
+                 M                           43.6154   40.4032   46.8276    5.3157    3.8118    8.7748
+                 Diff (1-2)  Pooled           2.1703   -1.9468    6.2875    5.1901    4.0704    7.1645
+                 Diff (1-2)  Satterthwaite    2.1703   -1.9575    6.2981                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25      1.09    0.2880
+                                 Satterthwaite  Unequal      24.622      1.08    0.2890
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        12        13      1.10    0.8646
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     7
+
+                                                  The TTEST Procedure
+                                                     Variable:  T3
+
+                 Gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                14   44.5714    3.1062    0.8302   39.0000   49.0000
+                 M                                13   46.3846    4.9420    1.3707   39.0000   56.0000
+                 Diff (1-2)  Pooled                    -1.8132    4.0915    1.5759                    
+                 Diff (1-2)  Satterthwaite             -1.8132              1.6025                    
+
+                 Gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                           44.5714   42.7780   46.3649    3.1062    2.2518    5.0042
+                 M                           46.3846   43.3982   49.3710    4.9420    3.5438    8.1579
+                 Diff (1-2)  Pooled          -1.8132   -5.0588    1.4324    4.0915    3.2088    5.6479
+                 Diff (1-2)  Satterthwaite   -1.8132   -5.1565    1.5301                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25     -1.15    0.2608
+                                 Satterthwaite  Unequal      19.942     -1.13    0.2713
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        12        13      2.53    0.1100
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     8
+
+                                                  The TTEST Procedure
+                                                     Variable:  T4
+
+                 Gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                14   45.5000    3.5680    0.9536   40.0000   53.0000
+                 M                                13   47.3846    4.3116    1.1958   40.0000   59.0000
+                 Diff (1-2)  Pooled                    -1.8846    3.9425    1.5185                    
+                 Diff (1-2)  Satterthwaite             -1.8846              1.5295                    
+
+                 Gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                           45.5000   43.4399   47.5601    3.5680    2.5867    5.7482
+                 M                           47.3846   44.7792   49.9901    4.3116    3.0918    7.1173
+                 Diff (1-2)  Pooled          -1.8846   -5.0120    1.2428    3.9425    3.0919    5.4422
+                 Diff (1-2)  Satterthwaite   -1.8846   -5.0457    1.2765                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            25     -1.24    0.2261
+                                 Satterthwaite  Unequal      23.385     -1.23    0.2301
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        12        13      1.46    0.5074
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_impulse_ttest",
+  "source_file": "STAT 321/Assignment3.sas",
+  "source_blob_sha": "2f28b7351a57125cf35603fdeae5ac6f688bca9f",
+  "source_commit": "b80cfba0851243c1490714bedb8a5d9706984b38",
+  "notes": "Environment-only changes: autoexec obs cap; bundle t003/t005 are the t-test and GLM halves of Assignment3.sas; t004 reads inline rows instead of the local CSV."
+}

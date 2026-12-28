@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T06:22:42.836996Z",
+  "_captured_run_id": "r_2d3d3adb9dda4d27854c4dc20c51ddc1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FLU has 68 observations and 3 variables.",
+    "NOTE: There were 68 observations read from the data set WORK.FLU.",
+    "NOTE: PROC PLOT produced 1 plot(s) from 68 observations."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

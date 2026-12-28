@@ -1,0 +1,172 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *Chad Jones;
+4
+5          *manually enter data;
+6          *name our variables ;
+7          data impulse;
+8          input ID $ Repoxodin $ Gender $ T1 T2 T3 T4;
+9          datalines;
+37         ;
+38         run;
+
+NOTE: The data set WORK.IMPULSE has 27 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39         *print to output window;
+40         proc print data=impulse;
+41         run;
+
+NOTE: There were 27 observations read from the data set WORK.IMPULSE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42         *data create new subset with ONLY Repoxodin;
+43         data impulse_repox;
+44         set impulse;
+45         if Repoxodin = 'R';
+46         run;
+
+NOTE: There were 27 observations read from the data set WORK.IMPULSE.
+NOTE: The data set WORK.IMPULSE_REPOX has 17 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47         *print to output window;
+48         proc print data=impulse_repox;
+49         run;
+
+NOTE: There were 17 observations read from the data set WORK.IMPULSE_REPOX.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50         *create another new data set with NO Repoxodin;
+51         data impulse_NOrepox;
+52         set impulse;
+53         if Repoxodin = 'C';
+54         run;
+
+NOTE: There were 27 observations read from the data set WORK.IMPULSE.
+NOTE: The data set WORK.IMPULSE_NOREPOX has 10 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+55         *print to output window;
+56         proc print data=impulse_NOrepox;
+57         run;
+
+NOTE: There were 10 observations read from the data set WORK.IMPULSE_NOREPOX.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58         *create a new subset with only Males;
+59         data impulse_male;
+60         set impulse;
+61         if Gender = 'M';
+62         run;
+
+NOTE: There were 27 observations read from the data set WORK.IMPULSE.
+NOTE: The data set WORK.IMPULSE_MALE has 13 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+63         *print to output window;
+64         proc print data=impulse_male;
+65         run;
+
+NOTE: There were 13 observations read from the data set WORK.IMPULSE_MALE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+66         *create a new subset with only Females;
+67         data impulse_female;
+68         set impulse;
+69         if Gender = 'F';
+70         run;
+
+NOTE: There were 27 observations read from the data set WORK.IMPULSE.
+NOTE: The data set WORK.IMPULSE_FEMALE has 14 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71         *print to output window;
+72         proc print data=impulse_female;
+73         run;
+
+NOTE: There were 14 observations read from the data set WORK.IMPULSE_FEMALE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+74         * get summary statistics for impulse;
+75         proc means data=impulse;
+76         var T1 T2 T3 T4;
+77         run;
+NOTE: There were 27 observations read from the data set WORK.IMPULSE.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78         *get summary statistics for impulse_Repoxodin;
+79         proc means data=impulse_repox;
+80         var T1 T2 T3 T4;
+81         run;
+NOTE: There were 17 observations read from the data set WORK.IMPULSE_REPOX.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+82         *get summary statistics for impulse_NOrepox;
+83         proc means data=impulse_NOrepox;
+84         var T1 T2 T3 T4;
+85         run;
+NOTE: There were 10 observations read from the data set WORK.IMPULSE_NOREPOX.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+86         *get summary statistics for impulse_male;
+87         proc means data=impulse_male;
+88         var T1 T2 T3 T4;
+89         run;
+NOTE: There were 13 observations read from the data set WORK.IMPULSE_MALE.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90         *get summary statistics for impulse_female;
+91         proc means data=impulse_female;
+92         var T1 T2 T3 T4;
+93         run;
+NOTE: There were 14 observations read from the data set WORK.IMPULSE_FEMALE.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T06:22:40.728747Z",
+  "_captured_run_id": "r_02b16e5b61db47658c0546ce2c308665",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.IMPULSE has 27 observations and 7 variables.",
+    "NOTE: There were 27 observations read from the data set WORK.IMPULSE.",
+    "NOTE: There were 27 observations read from the data set WORK.IMPULSE."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

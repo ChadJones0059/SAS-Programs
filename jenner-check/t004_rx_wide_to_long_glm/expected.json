@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T06:22:48.408844Z",
+  "_captured_run_id": "r_f9fbd190c185435ea1ec00af642b323a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.RXDATA has 20 observations and 5 variables.",
+    "NOTE: There were 20 observations read from the data set WORK.RXDATA.",
+    "NOTE: There were 20 observations read from the data set WORK.RXDATA."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

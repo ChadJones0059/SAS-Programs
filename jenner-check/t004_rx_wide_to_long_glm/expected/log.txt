@@ -1,0 +1,227 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          * #1 Convert the data format from wide to long. ;
+4          * Import data;
+5          * Need to combined Time values into one column;
+6          * Declare new variable to hold all Times from Time1 Time2 Time3;
+7          * Declare new variable 'Position' to keep track of Time;
+8          data Rxdata;
+9          input Subject $ Treatment $ Time1 Time2 Time3;
+10         datalines;
+31         ;
+32         run;
+
+NOTE: The data set WORK.RXDATA has 20 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         * Print out original formatting of data;
+34         proc print data=Rxdata;
+35         run;
+
+NOTE: There were 20 observations read from the data set WORK.RXDATA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36         * Put into sql format;
+37         proc sql;
+38         select * from Rxdata;
+39         quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+40         * Making new dataset for Time1 with new variables;
+41         data RxdataT1;
+42         set Rxdata;
+43         Time=Time1;
+44         Position=1;
+45         drop Time1 Time2 Time3;
+46         run;
+
+NOTE: There were 20 observations read from the data set WORK.RXDATA.
+NOTE: The data set WORK.RXDATAT1 has 20 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+47         * Making new dataset for Time2 with new variables;
+48         data RxdataT2;
+49         set Rxdata;
+50         Time=Time2;
+51         Position=2;
+52         drop Time1 Time2 Time3;
+53         run;
+
+NOTE: There were 20 observations read from the data set WORK.RXDATA.
+NOTE: The data set WORK.RXDATAT2 has 20 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+54         * Making new dataset for Time3 with new variables;
+55         data RxdataT3;
+56         set Rxdata;
+57         Time=Time3;
+58         Position=3;
+59         drop Time1 Time2 Time3;
+60         run;
+
+NOTE: There were 20 observations read from the data set WORK.RXDATA.
+NOTE: The data set WORK.RXDATAT3 has 20 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+61         * Making new dataset from wide to long;
+62         data LongRxdata;
+63         set RxdataT1 RxdataT2 RxdataT3;
+64         run;
+
+NOTE: There were 20 observations read from the data set WORK.RXDATAT1.
+NOTE: There were 20 observations read from the data set WORK.RXDATAT2.
+NOTE: There were 20 observations read from the data set WORK.RXDATAT3.
+NOTE: The data set WORK.LONGRXDATA has 60 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+65         quit;
+66         * Print data set in sql;
+67         proc sql;
+68         select * from LongRxdata;
+69         quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+70
+71         * #2 Conduct an ANOVA test to determine if differences in mean time differs across treatment.
+72         Be sure to state your hypothesis, significance level, decision rule and conclusion in the comments.
+73         Test using alpha = 0.05;
+74
+75         * Hypothesis for Time1:
+76         * H0: mu1 = mu2 = mu3;
+77         * HA: at least 2 mu differ;
+78         * Significance level: alpha = 0.05;
+79
+80         proc glm data=Rxdata;
+81         class Treatment;
+82         model Time1=Treatment;
+83         run;
+84         quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85         * Our p-value is < 0.0001 which is much smaller than our alpha
+86         of 0.05, therefore we reject the null hypothesis;
+87
+88         * Hypothesis for Time2:
+89         * H0: mu1 = mu2 = mu3;
+90         * HA: at least 2 mu differ;
+91         * Significance level: alpha = 0.05;
+92
+93         proc glm data=Rxdata;
+94         class Treatment;
+95         model Time2=Treatment;
+96         run;
+97         quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+98         * Again we can see our p-value is < 0.0001 which is much smaller than our alpha
+99         of 0.05, therefore we reject the null hypothesis;
+100
+101        * Hypothesis for Time3:
+102        * H0: mu1 = mu2 = mu3;
+103        * HA: at least 2 mu differ;
+104        * Significance level: alpha = 0.05;
+105
+106        proc glm data=Rxdata;
+107        class Treatment;
+108        model Time3=Treatment;
+109        run;
+110        quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+111        * Again we can see our p-value is < 0.0001 which is much smaller than our alpha
+112        of 0.05, therefore we reject the null hypothesis;
+113
+114        * #3 Conduct a post hoc test to determine where the differences exist in the
+115        data using Tukey's HSD procedure;
+116        * Find where these differences exist;
+117
+118        * Time1;
+119        proc glm data=Rxdata;
+120        class Treatment;
+121        model Time1=Treatment;
+122        lsmeans Treatment / adjust=Tukey;
+123        run;
+124        quit;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.40 seconds
+      cpu time            0.40 seconds
+      
+
+125        * From our results we see that Control and High have the largest statistical differences
+126        with a p-value of 0.0007 which is less than our alpha of 0.05;
+127
+128        * Time2;
+129        proc glm data=Rxdata;
+130        class Treatment;
+131        model Time2=Treatment;
+132        lsmeans Treatment / adjust=Tukey;
+133        run;
+134        quit;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.40 seconds
+      cpu time            0.40 seconds
+      
+
+135        * From our results we see that Low and High, have the largest statistical differences
+136        with a p-value of 0.0001 which is less than our alpha of 0.05;
+137
+138        * Time3;
+139        proc glm data=Rxdata;
+140        class Treatment;
+141        model Time3=Treatment;
+142        lsmeans Treatment / adjust=Tukey;
+143        run;
+144        quit;
+NOTE: PROC GLM integrated the Dunnett and Tukey probabilities by composite 20-point Gauss-Legendre rules. SAS 9.4
+      integrates them by its own numerical rule. Results can differ from SAS 9.4 in the trailing digits. JNUMERIC=SAS94
+      uses the documented SAS 9.4 method, or the closest reconstruction of it, for the Dunnett and Tukey probabilities;
+      this has not been confirmed against SAS 9.4 output.
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.40 seconds
+      cpu time            0.40 seconds
+      
+
+145        * From our results we see that Medium and High have the largest statistical differences
+146        with a p-value of 0.0001 which is less than our alpha of 0.05;

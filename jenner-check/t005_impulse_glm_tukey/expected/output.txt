@@ -1,0 +1,259 @@
+                                                   The Jenner System               06:22 Monday, December 28, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                             Class        Levels  Values  
+                                             ---------  --------  --------
+                                             Repoxodin         2  C R     
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     2
+
+                                                   The GLM Procedure
+                                                Dependent Variable: T1                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   118.016558   118.016558      1.82    0.1898
+                        Error                  25  1623.835294    64.953412                    
+                        Corrected Total        26  1741.851852                                 
+
+                                        R-Square  Coeff Var  Root MSE   T1 Mean
+                                        --------  ---------  --------  --------
+                                        0.067753   19.15519  8.059368  42.07407
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Repoxodin         1  118.0165577  118.0165577      1.82    0.1898
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Repoxodin         1  118.0165577  118.0165577      1.82    0.1898
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     3
+
+                                                   The GLM Procedure
+                                              Least Squares Means        
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                              H0:LSMean1=
+                                                                LSMean2
+                                       Repoxodin   T1 LSMEAN     Pr > |t|
+                                       ---------  ----------  -----------
+                                       C          44.8000000       0.1898
+                                       R          40.4705882             
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     4
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                             Class        Levels  Values  
+                                             ---------  --------  --------
+                                             Repoxodin         2  C R     
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     5
+
+                                                   The GLM Procedure
+                                                Dependent Variable: T2                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1    0.9204793    0.9204793      0.03    0.8580
+                        Error                  25  704.2647059   28.1705882                    
+                        Corrected Total        26  705.1851852                                 
+
+                                        R-Square  Coeff Var  Root MSE   T2 Mean
+                                        --------  ---------  --------  --------
+                                        0.001305   11.86301  5.307597  44.74074
+
+                            Source           DF   Type I SS  Mean Square   F Value    Pr > F
+                            ---------  --------  ----------  -----------  --------  --------
+                            Repoxodin         1  0.92047930   0.92047930      0.03    0.8580
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Repoxodin         1   0.92047930   0.92047930      0.03    0.8580
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     6
+
+                                                   The GLM Procedure
+                                              Least Squares Means        
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                              H0:LSMean1=
+                                                                LSMean2
+                                       Repoxodin   T2 LSMEAN     Pr > |t|
+                                       ---------  ----------  -----------
+                                       C          44.5000000       0.8580
+                                       R          44.8823529             
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     7
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                             Class        Levels  Values  
+                                             ---------  --------  --------
+                                             Repoxodin         2  C R     
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     8
+
+                                                   The GLM Procedure
+                                                Dependent Variable: T3                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   88.1254902   88.1254902      6.25    0.0193
+                        Error                  25  352.5411765   14.1016471                    
+                        Corrected Total        26  440.6666667                                 
+
+                                        R-Square  Coeff Var  Root MSE   T3 Mean
+                                        --------  ---------  --------  --------
+                                        0.199982   8.263311  3.755216  45.44444
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Repoxodin         1  88.12549020  88.12549020      6.25    0.0193
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Repoxodin         1  88.12549020  88.12549020      6.25    0.0193
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026     9
+
+                                                   The GLM Procedure
+                                              Least Squares Means        
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                              H0:LSMean1=
+                                                                LSMean2
+                                       Repoxodin   T3 LSMEAN     Pr > |t|
+                                       ---------  ----------  -----------
+                                       C          47.8000000       0.0193
+                                       R          44.0588235             
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    10
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                             Class        Levels  Values  
+                                             ---------  --------  --------
+                                             Repoxodin         2  C R     
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    11
+
+                                                   The GLM Procedure
+                                                Dependent Variable: T4                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1  106.7538126  106.7538126      8.73    0.0067
+                        Error                  25  305.7647059   12.2305882                    
+                        Corrected Total        26  412.5185185                                 
+
+                                        R-Square  Coeff Var  Root MSE   T4 Mean
+                                        --------  ---------  --------  --------
+                                        0.258786   7.535921  3.497226  46.40741
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Repoxodin         1  106.7538126  106.7538126      8.73    0.0067
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Repoxodin         1  106.7538126  106.7538126      8.73    0.0067
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    12
+
+                                                   The GLM Procedure
+                                              Least Squares Means        
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                              H0:LSMean1=
+                                                                LSMean2
+                                       Repoxodin   T4 LSMEAN     Pr > |t|
+                                       ---------  ----------  -----------
+                                       C          49.0000000       0.0067
+                                       R          44.8823529             
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    13
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Gender           2  F M     
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    14
+
+                                                   The GLM Procedure
+                                                Dependent Variable: T1                         
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   665.214489   665.214489     15.45    0.0006
+                        Error                  25  1076.637363    43.065495                    
+                        Corrected Total        26  1741.851852                                 
+
+                                        R-Square  Coeff Var  Root MSE   T1 Mean
+                                        --------  ---------  --------  --------
+                                        0.381901   15.59733  6.562431  42.07407
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Gender           1  665.2144892  665.2144892     15.45    0.0006
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Gender           1  665.2144892  665.2144892     15.45    0.0006
+
+
+                                                   The Jenner System               06:22 Monday, December 28, 2026    15
+
+                                                   The GLM Procedure
+                                              Least Squares Means       
+                                       Adjustment for Multiple Comparisons: Tukey
+
+                                                             H0:LSMean1=
+                                                               LSMean2
+                                       Gender     T1 LSMEAN     Pr > |t|
+                                       --------  ----------  -----------
+                                       F         46.8571429       0.0006
+                                       M         36.9230769             
+
